@@ -1,0 +1,1 @@
+[BSB-LAN manual](https://docs.bsb-lan.de) | [BSB-LAN latest version](https://github.com/fredlcore/BSB-LAN/archive/refs/heads/master.zip) | [BSB-LAN bug report](https://github.com/fredlcore/BSB-LAN/issues/new?assignees=&labels=&projects=&template=bug_report.md&title=%5BBUG%5D) | [BSB-LAN discussions](https://github.com/fredlcore/BSB-LAN/discussions)
