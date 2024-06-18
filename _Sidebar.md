@@ -1,6 +1,9 @@
-# [[Home]]
-## [[Accessing BSB–LAN securely from the internet]]
-## [[Optimizing your heating system]]
-## [[Adding sensors to BSB-LAN]]
-## [[Expand BSB-LAN with your own code]]
-## [[Adding selected parameters from release version 2.2]]
+- **[[Home]]**
+- **[[Hacks and Tricks]]**
+    - [[Accessing BSB–LAN securely from the internet]]
+- **[[Optimizing your heating system]]**
+    - [[Impact of the room temperature gain factor]]
+- **[[Adding extra hardware to BSB–LAN]]**
+    - [[Adding sensors to BSB-LAN]]
+- **[[Expand BSB-LAN with your own code]]**
+    - [[Adding selected parameters from release version 2.2]]
