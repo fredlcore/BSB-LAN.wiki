@@ -6,6 +6,7 @@
     - [[Emulation of fresence button]]
     - [[Accessing BSB–LAN securely from the internet]]
 - **[[Optimizing your heating system]]**
+    - [[Weighted average room temperature]]
     - [[Impact of the room temperature gain factor]]
 - **[[Adding extra hardware to BSB–LAN]]**
     - [[Adding sensors to BSB-LAN]]
