@@ -1,0 +1,1 @@
+There are various ways in which you can add functionality to BSB-LAN depending on your requirements, from adding individual parameters that you have confirmed working on your heating controller all the way up to adding your own code and functionality, or simply choose from the library of user-contributed content that might come in handy for your setup, too.
