@@ -1,5 +1,9 @@
 - **[[Home]]**
 - **[[Hacks and Tricks]]**
+    - [[Send room temperature to heater]]
+    - [[Send outside temperature to heater]]
+    - [[Force manual DHW-push]]
+    - [[Emulation of fresence button]]
     - [[Accessing BSB–LAN securely from the internet]]
 - **[[Optimizing your heating system]]**
     - [[Impact of the room temperature gain factor]]
