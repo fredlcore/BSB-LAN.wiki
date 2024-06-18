@@ -21,4 +21,37 @@ What can be done in this case is to ignore those rooms where the setpoint temper
 Taking the same temperatures as in the example above, we have a difference of `(20.0-18.0) = 2.0 °C` for room A and `(20.0-19.8) = 0.2 °C` for room B. Room C is left out of the equation as the room temperature has reached the setpoint temperature already. Now we add the differences and divide by the number of rooms: `(2.0+0.2)/2 = 2.2/2 = 1.1 °C`. Finally, we subtract this average cumulated difference from the setpoint temperature (20.0 °C): `20.0-1.1 = 18.9 °C`. Ergo, we send 18.9 as the room temperature to the heating system. A difference of 1.1 °C will force the heating system to turn on the heating and do so until the last room has reached the setpoint temperature.  
 If all rooms are at or above the setpoint temperature, we take the smallest difference between the rooms' (highest) setpoint temperature and the actual room temperature and add it to the (highest) setpoint temperature. For example, if rooms A, B and C have a room temperature of 20.2 °C, 21.0 °C and 21.4 °C and the setpoint temperature remains at 20.0 °C, then `20.2-20.0 = 0.2 °C` will be the smallest difference which will be added to the highest setpoint (in this case 20.0 °C for all rooms), i.e. 20.2 °C will be sent.  
 
-A coding example in Perl for FHEM can be found [here](https://forum.fhem.de/index.php/topic,60900.msg755975.html#msg755975).
+This coding example in Perl for FHEM was taken from [here](https://forum.fhem.de/index.php/topic,60900.msg755975.html#msg755975) and adjusted for more stringent variable names:
+```
+sub WeightedAverageTemperature($@){
+  my @devices = @_;
+  my ($device, $send_room_temperature, $lowest_room_temperature_difference, $temperature_difference, $rooms, $setpoint_temperature, $maximum_setpoint_temperature) = (0)x7;
+  my $lowest_temperature_difference = 99;
+  foreach $device (@devices) {
+    my $room_temperature = ReadingsVal("$device","temperature",0);               # adjust this to get the device's room temperature
+    my $setpoint_temperature = ReadingsVal("$device","desiredTemperature",0);    # adjust this to get the device's setpoint temperature
+    if ($room_temperature - $setpoint_temperature < $lowest_temperature_difference {
+      $lowest_temperature_difference = $room_temperature - $setpoint_temperature;
+    }
+    if ($setpoint_temperature > $maximum_setpoint_temperature) { $maximum_setpoint_temperature = $setpoint_temperature }
+
+    if ($room_temperature < $setpoint_temperature) {
+      $rooms++;
+      $temperature_difference = $temperature_difference + $room_temperature - $setpoint_temperature;
+    }
+  }
+
+  if ($rooms > 0) {
+    $send_room_temperature = $maximum_setpoint_temperature + ($temperature_difference / $rooms);
+  } else {
+    $send_room_temperature = $maximum_setpoint_temperature + $lowest_temperature_difference;
+  }
+
+# This assumes you have a FHEM device called "BSB-LAN" and have setup parameters 710, 712 and 10000 for writing:
+  fhem("set BSB-LAN 710 $maximum_setpoint_temperature");
+  fhem("set BSB-LAN 712 $maximum_setpoint_temperature");
+  fhem("set BSB-LAN 10000 $send_room_temperature");
+
+  return 1;
+}
+```
