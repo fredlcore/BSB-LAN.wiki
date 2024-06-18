@@ -1,5 +1,5 @@
 # [[Home]]
-## [[Accessing BSB-LAN securely from the internet]]
+## [[Accessing BSB–LAN securely from the internet]]
 ## [[Optimizing your heating system]]
 ## [[Adding sensors to BSB-LAN]]
 ## [[Expand BSB-LAN with your own code]]
