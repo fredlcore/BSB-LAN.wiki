@@ -1,0 +1,1 @@
+This section shows examples on how to add extra hardware to BSB-LAN, such as sensors or relays.
