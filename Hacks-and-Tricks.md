@@ -1,0 +1,1 @@
+In this section you will find hacks and tricks on how to make access to your BSB-LAN installation easier.
