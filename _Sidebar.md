@@ -10,6 +10,7 @@
     - [[Impact of the room temperature gain factor]]
 - **[[Adding extra hardware to BSB–LAN]]**
     - [[Adding sensors to BSB–LAN]]
+    - [[Adding a card reader to a ESP32-NodeMCU]]
 - **[[Expanding BSB-LAN]]**
     - [[Adding custom functions to BSB–LAN]]
     - [[Adding selected parameters from release version 2.2]]
