@@ -28,7 +28,7 @@ The pin numbers can be configured through these definements in `BSB_LAN_config.h
 However, the default settings should usually work.
 
 ## SD_MMC
-Some card readers also support connecting them to the microcontroller using the SD_MMC protocol which is about double as fast compared to SPI. Card readers that support this connection mode usually have several pull-up resistors of 10k between the data lines. If that is the case, then you could try if this setting also works for you:
+Some card readers also support connecting them to the microcontroller using the SD_MMC protocol which is about double as fast compared to SPI. Card readers that support this connection mode usually have several [pull-up resistors](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/peripherals/sd_pullup_requirements.html) of 10k between the data lines. If that is the case, then you could try if this setting also works for you:
 
 SD Card Adapter | ESP32 MCU
 -- | --
@@ -40,6 +40,6 @@ MISO | GPIO2
 GND | GND
 
 To tell BSB-LAN that you want to use SD_MMC instead of SPI, you have to remove the leading `//` from `#define FORCE_SD_MMC_ON_NODEMCU`.  
-**Attention:** Since GPIO2 is connected also during boot, this prevents the ESP from booting properly. So for any kind of reset, you have to remove the device from GPIO2.  
+**Attention:** Since GPIO2 is connected also during a firmware-update, this prevents the ESP from performing it properly. So for any kind of firmware update, you have to remove the device from GPIO2.  
 
 Thanks to GitHub user @sebi5361 for coming up with this solution in this [discussion](https://github.com/fredlcore/BSB-LAN/discussions/616)!
