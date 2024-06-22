@@ -18,7 +18,7 @@ CLK | GPIO18
 MISO | GPIO19
 GND | GND
 
-The pin numbers can be cnfigures through these definements in `BSB_LAN_config.h`:
+The pin numbers can be configured through these definements in `BSB_LAN_config.h`:
 ```
 #define SD_SCK 18
 #define SD_MISO 19
