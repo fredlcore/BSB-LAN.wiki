@@ -39,7 +39,7 @@ CLK | GPIO14
 MISO | GPIO2
 GND | GND
 
-To tell BSB-LAN that you want to use SD_MMC instead of SPI, you have to remove the leading `//` from `#define FORCE_SD_MMC_ON_NODEMCU`.
+To tell BSB-LAN that you want to use SD_MMC instead of SPI, you have to remove the leading `//` from `#define FORCE_SD_MMC_ON_NODEMCU`.  
 **Attention:** Since GPIO2 is connected also during boot, this prevents the ESP from booting properly. So for any kind of reset, you have to remove the device from GPIO2.  
 
 Thanks to GitHub user @sebi5361 for coming up with this solution in this [discussion](https://github.com/fredlcore/BSB-LAN/discussions/616)!
