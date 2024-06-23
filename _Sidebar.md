@@ -16,3 +16,4 @@
 - **[[Expanding BSB-LAN]]**
     - [[Adding custom functions to BSB–LAN]]
     - [[Adding selected parameters from release version 2.2]]
+    - [[Links to BSB-LAN-related projects]]
