@@ -47,5 +47,6 @@ function sendTemperature() {
   print("Calling URL ", bsb_lan_url);
   Shelly.call("HTTP.Request", header, function (result, error_code, error_message) {}, null);
 }
+
 Timer.set(61000, true, sendTemperature);
 ```
