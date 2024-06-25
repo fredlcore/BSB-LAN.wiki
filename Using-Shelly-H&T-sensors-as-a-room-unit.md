@@ -7,8 +7,8 @@ let CONFIG = {
   password: "xyz",
   parameter: "10000",
   
-  component: "switch:0",
-  propertyPath: "temperature.tC"
+  component: "temperature:0",
+  propertyPath: "tC"
 }
 
 function getNestedProperty(obj, path) {
