@@ -10,6 +10,7 @@
     - [[Impact of the room temperature gain factor]]
 - **[[Adding extra hardware to BSB–LAN]]**
     - [[Adding sensors to BSB–LAN]]
+    - [[Using Shelly H&T sensors]]
     - [[Adding a card reader to a ESP32-NodeMCU]]
     - [[Controlling relays via BSB-LAN]]
     - [[Accessing MAX! components from BSB-LAN]]
