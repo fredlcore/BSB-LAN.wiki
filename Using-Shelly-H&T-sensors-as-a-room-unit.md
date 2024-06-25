@@ -2,10 +2,10 @@ Shelly temperature sensors can be used to send their measured temperature to the
 ```
 let CONFIG = {
   host: "bsb-lan.local",
-  passkey: "4444",
-  username: "858",
-  password: "1AN",
-  parameter: "10001",
+  passkey: "1234",
+  username: "abc",
+  password: "xyz",
+  parameter: "10000",
   
   component: "switch:0",
   propertyPath: "temperature.tC"
