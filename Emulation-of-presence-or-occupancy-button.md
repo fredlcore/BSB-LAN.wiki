@@ -2,7 +2,7 @@ If the heating system is running in automatic mode (*and only(!) then*), you can
 
 To switch from comfort mode to reduced mode in HC1, call this URL:  
 `http://bsb-lan.local/S10110=1`  
-And to switch from reduced mode to comfort mode, call this URL:
+And to switch from reduced mode to comfort mode, call this URL:  
 `http://bsb-lan.local/S10110=2`  
 
 Again, please note that this function only works in automatic mode. Furthermore, these parameters cannot be read, so you have to keep track of the status via other parameters.
