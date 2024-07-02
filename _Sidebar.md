@@ -3,7 +3,7 @@
     - [[Send room temperature to heater]]
     - [[Send outside temperature to heater]]
     - [[Force manual DHW-push]]
-    - [[Emulation of presence button]]
+    - [[Emulation of occupancy button]]
     - [[Accessing BSB–LAN securely from the internet]]
 - **[[Optimizing your heating system]]**
     - [[Weighted average room temperature]]
