@@ -1,12 +1,12 @@
 Most microcontrollers allow to control relays, either those that are part of the microcontroller board (such as with the Olimex EVB) or those that can be attached to one or more of the GPIO pins.  
 In order to connect an external relay to the microcontroller, you have to connect it to power (VCC), ground (GND) and one unused GPIO per relay you want to control. Some external relay cards have multiple relays and thus need to be connected to one available GPIO each.  
 
-One you have connected the relay, you can turn the relay on and off simply by using the `/G` URL command. Let's take the built-in relay of the Olimex EVB as an example. The relays are connected to GPIO pins 32 and 33, so to turn the first relay on, you have to call the URL
+One you have connected the relay, you can turn the relay on and off simply by using the `/G` URL command. Let's take the built-in relay of the Olimex EVB as an example. The relays are connected to GPIO pins 32 and 33, so to turn the first relay on, you have to call the URL  
 `http://bsb-lan.local/G32=1`  
 and to turn it off, you have to issue  
 `http://bsb-lan.local/G32=0`  
 
-Likewise, for the second relay, you have to call this URL to turn it on:
+Likewise, for the second relay, you have to call this URL to turn it on:  
 `http://bsb-lan.local/G33=1`  
 and 
 `http://bsb-lan.local/G33=0`  
