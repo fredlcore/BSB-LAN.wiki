@@ -8,7 +8,7 @@ and to turn it off, you have to issue
 
 Likewise, for the second relay, you have to call this URL to turn it on:  
 `http://bsb-lan.local/G33=1`  
-and 
+and  
 `http://bsb-lan.local/G33=0`  
 to turn it off.
 
