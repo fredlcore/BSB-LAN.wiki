@@ -34,4 +34,4 @@ Since this will require converting the return value of the `query()` function, i
 |`max_dst_temp[]`|Contains the setpoint temperature|
 |`max_valve[]`|Contains the valve opening in percent|
 
-An example of how to use this feature can be found in the `custom_functions` folder in the "Send room temperature based on MAX thermostats" which can be used as a blueprint for further expansions.
+An example of how to use this feature can be found in the `custom_functions` folder in the "Send room temperature based on MAX thermostats" example which can be used as a blueprint for further expansions.
