@@ -1,1 +1,9 @@
-MAX! heating system
+BSB-LAN comes with support for accessing EQ3's MAX! (unfortunately discontinued) heating system components such as [radiator thermostats](https://www.eq-3.com/products/homematic/detail/max-radiator-thermostat-173.html) or [wall mounted thermostats](https://www.eq-3.com/products/homematic/detail/max-wall-thermostat.html). With this, you can integrate them directly into BSB-LAN without the use of a Home Automation system that would need to support them.
+
+### Accessing MAX! components
+
+MAX! components communicate wireless using the 868 MHz band, normally with a MAX! Cube which, however, is not openly accessible. You can either [hack the Cube or build your own CC1101 transceived using an Arduino Nano](https://forum.pimatic.org/topic/2483/pimatic-maxcul-and-max-cube-with-aculfw-acting-as-cul/12679.html) (another guide in German on how to flash the Cube can be found [here](https://web.archive.org/web/20210412013759/https://tinkerblog.net/maxcube-mit-culfw-flashen/)). Once the [aculfw firmware](http://culfw.de/commandref.html) is installed and connected to your network, you have access to the messages that the MAX! components exchange with each other.  
+
+### Configuring BSB-LAN for using MAX! components
+
+The first thing you need to do is to take note of the serial numbers that are printed on your MAX! component, sometimes inside the battery cover. They consist of leading letters follewed by several numbers, such as ***KEQ0505080***. Enter these serial numbers in the configuration, either under "MAX! Devices" in the web-interface or in ***BSB_LAN_config.h*** in ***max_device_list***.
