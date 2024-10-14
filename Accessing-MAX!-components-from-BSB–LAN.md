@@ -7,7 +7,7 @@ MAX! components communicate wireless using the 868 MHz band, normally with a MAX
 ### Configuring BSB-LAN for using MAX! components
 
 The first thing you need to do is to take note of the serial numbers that are printed on your MAX! component, sometimes inside the battery cover. They consist of leading letters follewed by several numbers, such as `KEQ0505080`. Enter these serial numbers in the configuration, either in the web-interface under "MAX! Devices" or in `BSB_LAN_config.h` under `max_device_list`.  
-After BSB-LAN has been restarted with these settings, you have to initiate the pairing procedure for each device once so that BSB-LAN can receive the devices' internal serial numbers (which are different from those entered in the configuration). This information is stored in the EEPROM and will remain there until the EEPROM is cleared (using `/NE` for example) or replaced.  
+After BSB-LAN has been restarted with these settings, you have to initiate the pairing procedure for each device once so that BSB-LAN can receive the devices' internal serial numbers (which are different from those entered in the configuration). This information is stored in the EEPROM and will remain there until the EEPROM is cleared (using `/NE` for example) or replaced (for example when the EEPROM layout is modified, see ChangeLog).  
 
 ### Accessing values from MAX! components
 
