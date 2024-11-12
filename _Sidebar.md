@@ -5,6 +5,7 @@
     - [[Force manual DHW-push]]
     - [[Emulation of presence or occupancy button]]
     - [[Accessing BSB–LAN securely from the internet]]
+    - [[Different log intervals with MQTT]]
 - **[[Optimizing your heating system]]**
     - [[Weighted average room temperature]]
     - [[Impact of the room temperature gain factor]]
