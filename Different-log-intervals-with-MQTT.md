@@ -1,5 +1,3 @@
-# How to implement different log intervals with MQTT
-
 BSB-LAN's internal logging feature only supports one logging interval for all logged parameters. While this is fine for most use cases, it might be desirable to have longer log intervals for parameters like outside temperature, and shorter ones for parameters like flow temperature or burner modulation.  
 
 By making use of the `/poll` topic right underneath the main MQTT topic, BSB-LAN can be instructed to update those parameters published to that topic. The trick now is to publish different parameters to `/poll` at different intervals, for example parameter 8700 for outside temperature every 10 minutes, and parameter 8950 for flow temperature every minute.  
