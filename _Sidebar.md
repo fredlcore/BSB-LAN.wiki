@@ -1,4 +1,5 @@
 - **[[Home]]**
+- **[[Special installation instructions for special heating systems]]**
 - **[[Hacks and Tricks]]**
     - [[Send room temperature to heater]]
     - [[Send outside temperature to heater]]
