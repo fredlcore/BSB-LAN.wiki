@@ -1,8 +1,8 @@
 Some heating systems are a bit more tricky to connect BSB-LAN to because, for example, because the heating system's controller does not directly expose the CL+/CL- or MB/DB connectors. Here are more specific instructions for those heating systems:
 
 # Connecting BAXI Luna Platinum to BSB-LAN
-1. Power off the heater (to make fully sure: pull it out from the 230V wall plug)
-2. Carefully pull out the Operating Unit from the heater.  
+1. Power off the heater (to be really on the safe side: unplug it from the wall outlet)
+2. Carefully pull out the operating unit from the heater.  
 It could be either the main operating unit:  
 ![Unbenannt](https://github.com/user-attachments/assets/eea5ec27-530b-4f5b-bac1-450bc5ec25c9)  
 Or if you have your main operating unit placed elsewhere and it is also used as a room thermostat, then the unit to pull out will look like this one:  
