@@ -2,7 +2,7 @@ This is a list of links to projects that have been developed around BSB-LAN and 
 
 - BSB-LAN contributor @dukess has created a [BSB-LAN fork](https://github.com/dukess/BSB-LAN/tree/BLE-sensors) that supports Bluetooth Low Energy (BLE) sensors such as the Xiamo Mijia sensors. A complete list of supported sensors can be found [here](https://github.com/pvvx/ble_monitor).
 
-- GitHub user @DE-cr has created [BSBmonCR](https://github.com/DE-cr/BSBmonCR), a software that runs on an ESP32 which connects to BSB-LAN and then monitors selected values and displays them as graphs on an optional external display.  
+- BSB-LAN contributor @DE-cr has created [BSBmonCR](https://github.com/DE-cr/BSBmonCR), a software that runs on an ESP32 which connects to BSB-LAN and then monitors selected values and displays them as graphs on an optional external display.  
 ![BSBmonCR](https://github.com/fredlcore/BSB-LAN/assets/24660955/1d41f604-28cc-43e9-b290-b7d805ddfcb1)
 
 - GitHub user @DaddySun has come up with a [solution for ESPeasy](https://github.com/DaddySun/Smart_Home_DIY/blob/master/Raumf%C3%BChler%20mit%20OLED) on how to use an ESP8266-based Wemos D1 with an attached DHT22 temperature sensor to periodically send the room temperature to the heater via BSB-LAN. You can find the schematics for the project [here](https://github.com/DaddySun/Smart_Home_DIY/blob/master/Raumf%C3%BChler%20mit%20OLED.PNG).
