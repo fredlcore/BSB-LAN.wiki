@@ -6,6 +6,7 @@
     - [[Force manual DHW-push]]
     - [[Emulation of presence or occupancy button]]
     - [[Different log intervals with MQTT]]
+    - [[Backing up your heating system parameters]]
     - [[Accessing BSB–LAN securely from the internet]]
 - **[[Optimizing your heating system]]**
     - [[Weighted average room temperature]]
