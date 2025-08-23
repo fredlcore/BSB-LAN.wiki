@@ -8,7 +8,7 @@
     - [[Different log intervals with MQTT]]
     - [[Backing up heating system parameters]]
     - [[Accessing BSB–LAN securely from the internet]]
-    - [[Installing BSB-LAN using arduino-cli]]
+    - [[Installing BSB‐LAN using arduino‐cli]]
 - **[[Optimizing your heating system]]**
     - [[Weighted average room temperature]]
     - [[Impact of the room temperature gain factor]]
