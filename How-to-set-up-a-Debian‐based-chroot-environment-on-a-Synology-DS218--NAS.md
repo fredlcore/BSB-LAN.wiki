@@ -18,8 +18,19 @@ sudo chroot $CHROOT /bin/bash
 ```
 ...and you've entered the debootstrap chroot environment. Now you can install all necessary packages using `apt-get`, completely detached from your Synology DSM system. Leave the chroot environment via `exit` and return whenever you want using `sudo chroot $CHROOT /bin/bash` (replace $CHROOT with the actual path or set $CHROOT as above).  
 Take note that the mounts do not survive a reboot, so before you enter the chroot, make sure they are set accordingly.  
+Alternatively, you can set up a script `debchroot.sh` that contains the relevant commands from above and use that one to enter the chroot environment:
+```
+CHROOT=/volume1/chroots/debian
+sudo mount -t proc proc $CHROOT/proc
+sudo mount -t sysfs sysfs $CHROOT/sys
+sudo mount --bind /dev $CHROOT/dev
+sudo cp /etc/hosts $CHROOT/etc/hosts
+sudo cp /proc/mounts $CHROOT/etc/mtab
+sudo chroot $CHROOT /bin/bash
+```
+If the mounts are already set, the script will notify you with warnings, but it enters the chroot environment nevertheless.  
 
-As a first step, you should install the proper locale:
+Once in the chroot environment, as a first step, you should install the proper locale:
 ```
 apt update
 apt install locales
