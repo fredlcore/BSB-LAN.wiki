@@ -1,6 +1,6 @@
 On some systems, it may be more convenient or even necessary (for example, on ARM architectures such as the Raspberry Pi or on some Synology NAS) to use the command-line-based `arduino-cli` tool instead of the full-blown Arduino IDE. These are the basic steps to install and compile BSB-LAN on those (Linux-compatible) machines:
 
-1. Make sure that your OS is a full 64-bit system, as the current ESP32 cores contain pre-compiled 64-bit binaries that won't run on a 32-bit OS. **Raspberry Pi OS' download website still defaults to 32-bit** as this will run on older Pis as well, **so watch out!**
+1. Make sure that your OS is a full 64-bit system, as the current ESP32 cores contain pre-compiled 64-bit binaries that won't run on a 32-bit OS. **Raspberry Pi OS' download website still defaults to 32-bit** as this will run on older Pis as well, **so watch out!** For a quick instruction on how to set up a Debian chroot environment on a Synology NAS, [see here](). 
 1. Install `arduino-cli` with the following command: `curl -fsSL https://raw.githubusercontent.com/arduino/arduino-cli/master/install.sh | sh`
 1. Move `arduino-cli` to a directory in the `$PATH`, e.g.: `sudo mv /home/pi/bin/arduino-cli /usr/local/bin/` (adjust `/home/pi/bin` according to the install location).
 1. Initialize configuration: `arduino-cli config init` (config should be created at `~/.arduino15/arduino-cli.yaml`)
