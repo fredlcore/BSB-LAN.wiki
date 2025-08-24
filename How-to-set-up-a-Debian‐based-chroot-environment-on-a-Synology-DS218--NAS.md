@@ -20,6 +20,8 @@ sudo chroot $CHROOT /bin/bash
 Take note that the mounts do not survive a reboot, so before you enter the chroot, make sure they are set accordingly.  
 Alternatively, you can set up a script `debchroot.sh` that contains the relevant commands from above and use that one to enter the chroot environment:
 ```
+#!/bin/bash
+
 CHROOT=/volume1/chroots/debian
 sudo mount -t proc proc $CHROOT/proc
 sudo mount -t sysfs sysfs $CHROOT/sys
