@@ -26,3 +26,11 @@ apt install locales
 echo "en_US.UTF-8 UTF-8" >> /etc/locale.gen
 locale-gen
 ```
+And these are further necessary/useful packages required to compile BSB-LAN using `arduino-cli`:
+```
+apt install curl
+apt install unzip
+apt install python3
+apt install minicom
+```
+Then you can continue with installing `arduino-cli` as described [here](https://github.com/fredlcore/BSB-LAN/wiki/Installing-BSB%E2%80%90LAN-using-arduino%E2%80%90cli).
