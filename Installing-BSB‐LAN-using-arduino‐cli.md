@@ -4,6 +4,7 @@ On some systems, it may be more convenient or even necessary (for example, on AR
 1. Install `arduino-cli` with the following command: `curl -fsSL https://raw.githubusercontent.com/arduino/arduino-cli/master/install.sh | sh`
 1. Move `arduino-cli` to a directory in the `$PATH`, e.g.: `sudo mv /home/pi/bin/arduino-cli /usr/local/bin/` (adjust `/home/pi/bin` according to the install location).
 1. Initialize configuration: `arduino-cli config init` (config should be created at `~/.arduino15/arduino-cli.yaml`)
+1. Increase the timeout to 10 minutes to prevent broken downloads: `arduino-cli config set network.connection_timeout 10m`. If there are still problems, you may add `GODEBUG=http2client=0 ` (including the space at the end) in front of every `arduino-cli` command that has download problems.
 1. Update core index and install board support: `arduino-cli core update-index` followed by either `arduino-cli core install esp32:esp32` (for ESP32) or `arduino-cli core install arduino:sam` for Arduino Due (**attention: not available on ARM!**)
 1. Then compile and flash using one of these commands:  
 **Olimex EVB:** `arduino-cli compile --upload -p /dev/ttyUSB0 --fqbn esp32:esp32:esp32-evb:UploadSpeed=460800 --build-property build.partitions=min_spiffs --build-property upload.maximum_size=1966080 BSB-LAN-master/BSB_LAN`  
