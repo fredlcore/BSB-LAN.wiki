@@ -13,4 +13,4 @@ On some systems, it may be more convenient or even necessary (for example, on AR
 **Arduino Due:** `arduino-cli compile --upload -p /dev/ttyACM0 --fqbn arduino:sam:arduino_due_x_dbg BSB-LAN-master/BSB_LAN`  
 **Attention: Adjust `/dev/ttyUSB0` and `BSB-LAN-master/BSB_LAN` according to your system!**
 
-If your system does not support the flash tool (such as `esptool_py` on Synology NAS without using the chroot workaround), then you can also just compile the binary and upload it via the OTA upload function of BSB-LAN. Add the `--build-path ./build` option to find your compiled binaries easier.
+If your system does not support the flash tool (such as `esptool_py` on Synology NAS without using the chroot workaround), then you can also just compile the binary and upload it via the OTA upload function of BSB-LAN. Add the `--build-path ./build` option to easily locate your compiled binaries in the `build` sub-directory of the current path.
