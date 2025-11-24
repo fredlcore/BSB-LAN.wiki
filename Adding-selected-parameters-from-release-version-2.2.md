@@ -32,7 +32,7 @@ const char ENUM701[] PROGMEM_LATEST = {
 "\x02 " ENUM701_02_TEXT
 };
 ```
-For purely numerical parameters that do not have a selection menu but only display a temperature value, for example, this step is omitted because there is then a "const char ENUM..." entry.  
+For purely numerical parameters that do not have a selection menu but only display a temperature value, for example, this step is omitted because there is no "const char ENUM..." entry.  
 
 Finally, you will find the actual table entry for parameter 701, which looks like this:  
 ```
