@@ -13,3 +13,7 @@ If you have more than one device in your heating system (for example in an LPB s
 
 **Attention:** The parameters are restored in numerical order. However, some parameters are only becoming active if another parameter has been set accordingly. If these parameters are not in the required numerical order, this might result in undefined or even unintended configurations. It is therefore advisable to check if all parameters have been set correctly. This can be done by downloading another backup via `/JB` and compare it with the first one and then investigate any differences.  
 **In any case, you are doing this on your own risk!** 
+
+### The safe(r) alternative ###
+
+Simply query all parameters using the `/0-11000` URL and save the result in the browser to a text file. With this file, you can later on either look up the settings of individual parameters, or you can run a comparison (e.g. using `diff` on Linux) between the current settings and the backup in order to spot the differences and then adjust the parameters manually, step-by-step.
