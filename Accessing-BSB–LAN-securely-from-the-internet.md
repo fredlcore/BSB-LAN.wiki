@@ -1,4 +1,13 @@
-This section describes the basic options for securely accessing BSB-LAN from the Internet. Due to the large number of routers available, only the most important steps can be described here; for further details, please refer to the manual for the respective router. We cannot provide support for setting up these steps, please ask for advice in suitable Internet forums.
+This section describes the basic options for securely accessing BSB-LAN from the Internet:
+
+# Using MQTT to access BSB-LAN's parameters
+
+This is the most recommended way to control your heating system from outside your home. By connecting BSB-LAN to an MQTT broker, you can read and write your heating system's parameters using MQTT messages, for example by using the free [MQTT Explorer](https://mqtt-explorer.com/) software, or any other home automation system that you are running on- or off-site. The structure of the MQTT messages is described [here](https://docs.bsb-lan.de/homeautomation.html#exchanging-data-via-mqtt).  
+This approach is recommended because you can access the MQTT broker securely via SSL/TLS, and the broker acts as a relay between your site and the rest of the internet, therefore requiring no open ports on your router.
+
+# Directly accessing BSB-LAN from the internet
+
+Due to the large number of routers available, only the most important steps can be described here; for further details, please refer to the manual for the respective router. We cannot provide support for setting up these steps, please ask for advice in suitable Internet forums.
 
 ## Basic requirement: Set up (sub)domain with dynamic DNS
 To enable external access, you need your own (sub)domain that can be reached from the internet via a dynamic DNS service. Some router or NAS providers such as AVM or Synology offer such a service directly for their customers, otherwise you must have your own domain (e.g. mein-zuhause.de), where you then set up a subdomain (here in the example bsb-lan.mein-zuhause.de), which must then be configured accordingly together with the dynamic DNS provider.
