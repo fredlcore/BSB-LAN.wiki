@@ -22,5 +22,5 @@
     - [[Adding custom functions to BSB–LAN]]
     - [[Adding selected parameters from release version 2.2]]
     - [[Links to BSB–LAN–related projects]]
-- **[[Using the Arduino Due adapter on an ESP32]]**
+- **[[Using the Arduino adapter on an ESP32]]**
 - **[[Map of BSB‐LAN installations]]**
