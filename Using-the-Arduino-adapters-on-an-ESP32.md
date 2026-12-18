@@ -1,5 +1,9 @@
 If for some reason you need to move from the Arduino Mega or Due to an ESP32 microcontroller (for example to use WiFi instead of Ethernet), then you can still use some of the Arduino adapters also on the ESP32, if you can live with connecting the ESP32 and the adapter "on the fly" using jumper wires.   
 
+# Pin mappings on the ESP32 adapter
+
+<img alt="Logic Level Adapter" src="https://github.com/user-attachments/assets/eaa20c7f-8eb4-42b3-a9c5-b3484b5d3c76" />
+
 # Arduino Due adapter (with EEPROM chip)
 
 All you need to do is connect four lines between the adapter and the ESP32: RX1, TX1, VCC/3V3 and GND. All one-to-one.
