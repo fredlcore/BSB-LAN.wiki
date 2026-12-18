@@ -12,6 +12,7 @@
 - **[[Optimizing your heating system]]**
     - [[Weighted average room temperature]]
     - [[Impact of the room temperature gain factor]]
+- **[[Pin mapping of the ESP32 adapters]]**
 - **[[Adding extra hardware to BSB–LAN]]**
     - [[Adding sensors to BSB–LAN]]
     - [[Using Shelly H&T sensors as a room unit]]
